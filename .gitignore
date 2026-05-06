@@ -1,0 +1,10 @@
+minimap_icons
+venv
+__pycache__
+.vscode
+minimap_icons
+training_images
+training_images_full
+dataset_*
+training_labels
+results
